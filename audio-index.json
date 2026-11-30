@@ -836,7 +836,7 @@
   },
   {
     "id": "0aafa0e98ba8b8a1",
-    "title": "Der ehrbare Antisemitismus (G Scheit, M Holmes)",
+    "title": "Der ehrbare Antisemitismus: Über Jean Améry – Ein Vortrag von Dr Scheit & Holmes (2002)",
     "name": "Der_ehrbare_Antisemitismus_(G.Scheit,_M.Holmes).mp3",
     "url": "https://audioarchiv.k23.in/Radio/Context_XXI-Cafe_Critique/Der_ehrbare_Antisemitismus_%28G.Scheit%2C_M.Holmes%29.mp3",
     "folder": "Radio/Context_XXI-Cafe_Critique",
@@ -845,6 +845,7 @@
     "source": "K23 Audioarchiv",
     "tags": [
       "Antisemitismus",
+      "Jean Améry",
       "Radio"
     ],
     "size": "",
@@ -853,9 +854,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=PCPBy0-Dl9s",
+    "youtubeTitle": "Der ehrbare Antisemitismus: Über Jean Améry – Ein Vortrag von Dr Scheit & Holmes (2002)",
+    "matchScore": 0.92
   },
   {
     "id": "e8e6b54d0723347b",
@@ -1295,7 +1296,7 @@
   },
   {
     "id": "edacf2b26dc544b1",
-    "title": "Reformation – Revolution – Transformation: Bewahren, Verändern & Überwinden (2025)",
+    "title": "Reformation – Revolution – Transformation: Preserving, Changing & Overcoming (2025)",
     "name": "14_Die_Revolution_in_der_Revolution.mp3",
     "url": "https://audioarchiv.k23.in/Radio/Context_XXI-Cafe_Critique/Johannes_Agnoli-Die_Geschichte_der_Subversion/14_Die_Revolution_in_der_Revolution.mp3",
     "folder": "Radio/Context_XXI-Cafe_Critique/Johannes_Agnoli-Die_Geschichte_der_Subversion",
@@ -1313,7 +1314,7 @@
     "sortDate": "",
     "description": "",
     "youtubeUrl": "https://www.youtube.com/watch?v=EBUBOtndH8k",
-    "youtubeTitle": "Reformation – Revolution – Transformation: Bewahren, Verändern & Überwinden (2025)",
+    "youtubeTitle": "Reformation – Revolution – Transformation: Preserving, Changing & Overcoming (2025)",
     "matchScore": 0.92
   },
   {
@@ -1664,7 +1665,7 @@
   },
   {
     "id": "4c52e5f4e876b20f",
-    "title": "Reformation – Revolution – Transformation: Bewahren, Verändern & Überwinden (2025)",
+    "title": "Reformation – Revolution – Transformation: Preserving, Changing & Overcoming (2025)",
     "name": "14_Die_Revolution_in_der_Revolution.mp3",
     "url": "https://audioarchiv.k23.in/Radio/Context_XXI-Cafe_Critique/Johannes_Agnoli-Die_Geschichte_der_Subversion/geschnitten/14_Die_Revolution_in_der_Revolution.mp3",
     "folder": "Radio/Context_XXI-Cafe_Critique/Johannes_Agnoli-Die_Geschichte_der_Subversion/geschnitten",
@@ -1682,7 +1683,7 @@
     "sortDate": "",
     "description": "",
     "youtubeUrl": "https://www.youtube.com/watch?v=EBUBOtndH8k",
-    "youtubeTitle": "Reformation – Revolution – Transformation: Bewahren, Verändern & Überwinden (2025)",
+    "youtubeTitle": "Reformation – Revolution – Transformation: Preserving, Changing & Overcoming (2025)",
     "matchScore": 0.92
   },
   {
@@ -30815,33 +30816,11 @@
   },
   {
     "id": "bdc973c99d3ccb99",
-    "title": "Mikhail Alexandrovich Bakunin | Explosion of Global Antisemitism (51)",
+    "title": "Michail Alexandrowitsch Bakunin | Explosion des globalen Antisemitismus (51)",
     "name": "01-bakunin.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Anarchismus/Libert%E4re%20Reihe/01-bakunin.mp3",
     "folder": "Referate/Anarchismus/Libert�re Reihe",
     "path": "Referate/Anarchismus/Libert�re Reihe/01-bakunin.mp3",
-    "displayPath": "Referate / Anarchismus / Libert�re Reihe",
-    "source": "K23 Audioarchiv",
-    "tags": [
-      "Anarchismus"
-    ],
-    "size": "",
-    "sizeBytes": 0,
-    "dateLabel": "",
-    "dateIso": "",
-    "sortDate": "",
-    "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=XpyFIPMwtXU",
-    "youtubeTitle": "Mikhail Alexandrovich Bakunin | Explosion of Global Antisemitism (51)",
-    "matchScore": 0.92
-  },
-  {
-    "id": "b20869c50312d9ad",
-    "title": "Einführung Antisemitismuskritik & linker Antisemitismus | Ein Vortrag von Peter Schulz (2025)",
-    "name": "08-einfuehrung.mp3",
-    "url": "https://audioarchiv.k23.in/Referate/Anarchismus/Libert%E4re%20Reihe/08-einfuehrung.mp3",
-    "folder": "Referate/Anarchismus/Libert�re Reihe",
-    "path": "Referate/Anarchismus/Libert�re Reihe/08-einfuehrung.mp3",
     "displayPath": "Referate / Anarchismus / Libert�re Reihe",
     "source": "K23 Audioarchiv",
     "tags": [
@@ -30854,8 +30833,31 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=V0Rusuck7FU",
-    "youtubeTitle": "Einführung Antisemitismuskritik & linker Antisemitismus | Ein Vortrag von Peter Schulz (2025)",
+    "youtubeUrl": "https://www.youtube.com/watch?v=XpyFIPMwtXU",
+    "youtubeTitle": "Michail Alexandrowitsch Bakunin | Explosion des globalen Antisemitismus (51)",
+    "matchScore": 0.92
+  },
+  {
+    "id": "b20869c50312d9ad",
+    "title": "Die abstrakte Gewalt des Kapitals: Einführung in die Kritik der politischen Ökonomie (2018)",
+    "name": "08-einfuehrung.mp3",
+    "url": "https://audioarchiv.k23.in/Referate/Anarchismus/Libert%E4re%20Reihe/08-einfuehrung.mp3",
+    "folder": "Referate/Anarchismus/Libert�re Reihe",
+    "path": "Referate/Anarchismus/Libert�re Reihe/08-einfuehrung.mp3",
+    "displayPath": "Referate / Anarchismus / Libert�re Reihe",
+    "source": "K23 Audioarchiv",
+    "tags": [
+      "Anarchismus",
+      "Kapitalismus"
+    ],
+    "size": "",
+    "sizeBytes": 0,
+    "dateLabel": "",
+    "dateIso": "",
+    "sortDate": "",
+    "description": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=iNnERo4VQRc",
+    "youtubeTitle": "Die abstrakte Gewalt des Kapitals: Einführung in die Kritik der politischen Ökonomie (2018)",
     "matchScore": 0.92
   },
   {
@@ -34419,9 +34421,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=z0YM0HthZ3A",
-    "youtubeTitle": "Adorno, Sartre & die Sehnsucht nach der positiven Freiheit – Ein Vortrag von Dr Klaue (2011)",
-    "matchScore": 0.805
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "4c47da3c0ff5bbe5",
@@ -34442,9 +34444,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=z0YM0HthZ3A",
-    "youtubeTitle": "Adorno, Sartre & die Sehnsucht nach der positiven Freiheit – Ein Vortrag von Dr Klaue (2011)",
-    "matchScore": 0.805
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "99a40c7069ae64d3",
@@ -42679,9 +42681,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ufx1j-OrTDc",
-    "youtubeTitle": "Sozialpsychologische Perspektiven auf den Faschismus – Ein Vortrag von Dr Fiona Kalkstein (2025)",
-    "matchScore": 0.789
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "351843123705d94f",
@@ -43263,9 +43265,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=YwKdSoEE5qM",
-    "youtubeTitle": "Figuren dialektischen Hörens bei Benjamin – Ein Vortrag von Martin Mettin (2020)",
-    "matchScore": 0.805
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "25bcedab5907efc9",
@@ -44245,9 +44247,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=2VNpbKSQpTo",
-    "youtubeTitle": "Luxemburgs Kritik der \"nationalen Befreiung\" – Ein Vortrag von Olaf Kistenmacher (2024)",
-    "matchScore": 0.789
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "80212922c0fe21ad",
@@ -46401,7 +46403,7 @@
   },
   {
     "id": "787a3e9886e59494",
-    "title": "Lukas – Holfeld Hoelderlin und die Versteinerung der Revolutionaere",
+    "title": "Hölderlin & die Versteinerung der Revolutionäre – Ein Vortrag von Lukas Holfeld (2013)",
     "name": "Lukas-Holfeld_Hoelderlin_und_die_Versteinerung_der_Revolutionaere.MP3",
     "url": "https://audioarchiv.k23.in/Referate/Kritische_Interventionen_Halle/Kunst_2013/Lukas-Holfeld_Hoelderlin_und_die_Versteinerung_der_Revolutionaere.MP3",
     "folder": "Referate/Kritische_Interventionen_Halle/Kunst_2013",
@@ -46415,9 +46417,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=H2NZx1_styo",
+    "youtubeTitle": "Hölderlin & die Versteinerung der Revolutionäre – Ein Vortrag von Lukas Holfeld (2013)",
+    "matchScore": 0.92
   },
   {
     "id": "6dbf79f52e1d146c",
@@ -46435,9 +46437,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=H2NZx1_styo",
+    "youtubeTitle": "Hölderlin & die Versteinerung der Revolutionäre – Ein Vortrag von Lukas Holfeld (2013)",
+    "matchScore": 0.767
   },
   {
     "id": "db6bd661ad400512",
@@ -51380,7 +51382,7 @@
   },
   {
     "id": "8be23baa88c0a48d",
-    "title": "Über Walter Benjamins Geschichtsphilosophie (2008)",
+    "title": "Walter Benjamins Geschichtsphilosophie",
     "name": "Walter_Benjamins_Geschichtsphilosophie.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Marcus_Hawel/Walter_Benjamins_Geschichtsphilosophie.mp3",
     "folder": "Referate/Marcus_Hawel",
@@ -51396,9 +51398,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=u31VK4uXc18",
-    "youtubeTitle": "Über Walter Benjamins Geschichtsphilosophie (2008)",
-    "matchScore": 0.93
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "d61597ea3400c321",
@@ -52853,9 +52855,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=fovO49IW5ZY",
-    "youtubeTitle": "Der Begriff der Natur in der Epoche des Liberalismus – Ein Vortrag von Prof Dr Stapelfeldt (2013)",
-    "matchScore": 0.789
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "c669927ae4a2ee8e",
@@ -53699,9 +53701,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=UWnG5CQ3vFw",
-    "youtubeTitle": "Einführung in die Kritik des Antiimperialismus Eine notwendige Erinnerung an Rosa Luxemburg (2012)",
-    "matchScore": 0.85
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "d0663005b442cb2a",
@@ -54421,7 +54423,7 @@
   },
   {
     "id": "d6603d5b676fa663",
-    "title": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
+    "title": "Entkorkte Flaschenpost – Kritische Theorie und Student innenbewegung 1",
     "name": "Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_1.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Roger_Behrens/Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_1.mp3",
     "folder": "Referate/Roger_Behrens",
@@ -54429,9 +54431,8 @@
     "displayPath": "Referate / Roger Behrens",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Adorno",
       "Kritische Theorie",
-      "Marcuse",
+      "Entkorkte Flaschenpost",
       "Roger Behrens"
     ],
     "size": "",
@@ -54440,13 +54441,13 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=EOYzWslJckI",
-    "youtubeTitle": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "5c68a9fdb1412882",
-    "title": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
+    "title": "Entkorkte Flaschenpost – Kritische Theorie und Student innenbewegung 2",
     "name": "Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_2.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Roger_Behrens/Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_2.mp3",
     "folder": "Referate/Roger_Behrens",
@@ -54454,9 +54455,8 @@
     "displayPath": "Referate / Roger Behrens",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Adorno",
       "Kritische Theorie",
-      "Marcuse",
+      "Entkorkte Flaschenpost",
       "Roger Behrens"
     ],
     "size": "",
@@ -54465,9 +54465,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=EOYzWslJckI",
-    "youtubeTitle": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "9f51f30c877d678e",
@@ -55973,7 +55973,7 @@
   },
   {
     "id": "91cfaf5818d727a9",
-    "title": "Kritiken des Parlamentarismus – ein Vergleich",
+    "title": "Echte Demokratie jetzt!? Kritiken des Parlamentarismus – Ein Vergleich",
     "name": "Kritiken_des_Parlamentarismus_-_ein_Vergleich.mp3",
     "url": "https://audioarchiv.k23.in/Referate/The_Future_is_unwritten-Leipzig/Kritiken_des_Parlamentarismus_-_ein_Vergleich.mp3",
     "folder": "Referate/The_Future_is_unwritten-Leipzig",
@@ -55987,9 +55987,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=xWEfTXF8PFc",
+    "youtubeTitle": "Echte Demokratie jetzt!? Kritiken des Parlamentarismus – Ein Vergleich",
+    "matchScore": 0.93
   },
   {
     "id": "59a7ea6f97ec422d",
@@ -56445,7 +56445,7 @@
   },
   {
     "id": "51beb2041714b439",
-    "title": "Kritische Theorie des Zionismus & der Antizionismus der Linken – Vortrag von Stephan Grigat (2018)",
+    "title": "Stephan Grigat – Kritische Theorie des Zionismus",
     "name": "Stephan_Grigat-Kritische_Theorie_des_Zionismus.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Tjark_Kunstreich/Quer_zur_Wirklichkeit-Ringvorlesung_KT-2009/Stephan_Grigat-Kritische_Theorie_des_Zionismus.mp3",
     "folder": "Referate/Tjark_Kunstreich/Quer_zur_Wirklichkeit-Ringvorlesung_KT-2009",
@@ -56455,7 +56455,8 @@
     "tags": [
       "Kritische Theorie",
       "Israel",
-      "Literatur"
+      "Literatur",
+      "Stephan Grigat"
     ],
     "size": "",
     "sizeBytes": 0,
@@ -56463,9 +56464,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=JlGNPntyn_s",
-    "youtubeTitle": "Kritische Theorie des Zionismus & der Antizionismus der Linken – Vortrag von Stephan Grigat (2018)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "cfd75ce927da0a02",
@@ -57338,7 +57339,7 @@
   },
   {
     "id": "476a4a953bade7a7",
-    "title": "Left in Darkness: Die Linke, der Islamismus & die Frage der globalen Solidarität | Podium (2024)",
+    "title": "Marx & die Kritik des Rechts – Ein Podium mit Christoph Menke & André Kistner (2015)",
     "name": "20_podium.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Traditionalit%C3%A4t_und_Aktualit%C3%A4t/20_podium.mp3",
     "folder": "Referate/Traditionalität_und_Aktualität",
@@ -57346,7 +57347,8 @@
     "displayPath": "Referate / Traditionalität und Aktualität",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Islamismus"
+      "Christoph Menke",
+      "Marx"
     ],
     "size": "",
     "sizeBytes": 0,
@@ -57354,8 +57356,8 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=4ccOSjhdd40",
-    "youtubeTitle": "Left in Darkness: Die Linke, der Islamismus & die Frage der globalen Solidarität | Podium (2024)",
+    "youtubeUrl": "https://www.youtube.com/watch?v=-VwkdxIbK8g",
+    "youtubeTitle": "Marx & die Kritik des Rechts – Ein Podium mit Christoph Menke & André Kistner (2015)",
     "matchScore": 0.92
   },
   {
@@ -59451,9 +59453,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=PHSz1No03KA",
+    "youtubeTitle": "Folter & Vernichtung Jean Amérys immanente Kritik an der Philosophie Jean – Paul Sartres (2012)",
+    "matchScore": 0.865
   },
   {
     "id": "358370661239a85b",
