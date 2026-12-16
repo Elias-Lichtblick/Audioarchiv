@@ -836,7 +836,7 @@
   },
   {
     "id": "0aafa0e98ba8b8a1",
-    "title": "Der ehrbare Antisemitismus: Über Jean Améry – Ein Vortrag von Dr Scheit & Holmes (2002)",
+    "title": "Der ehrbare Antisemitismus (G Scheit, M Holmes)",
     "name": "Der_ehrbare_Antisemitismus_(G.Scheit,_M.Holmes).mp3",
     "url": "https://audioarchiv.k23.in/Radio/Context_XXI-Cafe_Critique/Der_ehrbare_Antisemitismus_%28G.Scheit%2C_M.Holmes%29.mp3",
     "folder": "Radio/Context_XXI-Cafe_Critique",
@@ -845,7 +845,6 @@
     "source": "K23 Audioarchiv",
     "tags": [
       "Antisemitismus",
-      "Jean Améry",
       "Radio"
     ],
     "size": "",
@@ -854,9 +853,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=PCPBy0-Dl9s",
-    "youtubeTitle": "Der ehrbare Antisemitismus: Über Jean Améry – Ein Vortrag von Dr Scheit & Holmes (2002)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "e8e6b54d0723347b",
@@ -25030,7 +25029,7 @@
   },
   {
     "id": "2a3e33fe80cff955",
-    "title": "Diethard Behrens – Die Befreiung von der Knechtschaft",
+    "title": "Die Befreiung von der Knechtschaft? Diethard Behrens über die russische Revolution & Stalinismus",
     "name": "Diethard_Behrens-Die_Befreiung_von_der_Knechtschaft.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Diethard_Behrens-Die_Befreiung_von_der_Knechtschaft.mp3",
     "folder": "Referate",
@@ -25038,7 +25037,6 @@
     "displayPath": "Referate",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Diethard Behrens",
       "Roger Behrens"
     ],
     "size": "",
@@ -25047,9 +25045,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=a9kllhy58R0",
+    "youtubeTitle": "Die Befreiung von der Knechtschaft? Diethard Behrens über die russische Revolution & Stalinismus",
+    "matchScore": 0.92
   },
   {
     "id": "19df3016eecdd62f",
@@ -33581,25 +33579,23 @@
   },
   {
     "id": "74cd8cea514626a2",
-    "title": "Mein 1968 – Ein Gespräch mit Hannes Heer (2018)",
+    "title": "Hannes – heer – mein – 68",
     "name": "hannes-heer-mein-68.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Das_Unmoegliche_Verlangen_2018/hannes-heer-mein-68.mp3",
     "folder": "Referate/Das_Unmoegliche_Verlangen_2018",
     "path": "Referate/Das_Unmoegliche_Verlangen_2018/hannes-heer-mein-68.mp3",
     "displayPath": "Referate / Das Unmoegliche Verlangen 2018",
     "source": "K23 Audioarchiv",
-    "tags": [
-      "Hannes Heer"
-    ],
+    "tags": [],
     "size": "",
     "sizeBytes": 0,
     "dateLabel": "",
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=pOLVReW8TnQ",
-    "youtubeTitle": "Mein 1968 – Ein Gespräch mit Hannes Heer (2018)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "6458c1bed19e9e76",
@@ -37895,9 +37891,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=aTpNl7GF1K0",
-    "youtubeTitle": "Die Abwesenheit des Souveräns: Die Eurokrise & der Anti – EU – Populismus – Vortrag von Dr Scheit(2013)",
-    "matchScore": 0.805
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "dbfa2b201de0af95",
@@ -38290,7 +38286,7 @@
   },
   {
     "id": "01a4885e56d046d5",
-    "title": "Zum Verhaeltnis von Krise und Kritik (Diskussion)",
+    "title": "Zum Verhältnis von Krise und Kritik – Ein Vortrag von Gerhard Stapelfeldt (2009)",
     "name": "Zum_Verhaeltnis_von_Krise_und_Kritik_(Diskussion).mp3",
     "url": "https://audioarchiv.k23.in/Referate/Gerhard_Stapelfeldt/Zum_Verhaeltnis_von_Krise_und_Kritik_%28Diskussion%29.mp3",
     "folder": "Referate/Gerhard_Stapelfeldt",
@@ -38304,9 +38300,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=XGIpVrkKU3Y",
+    "youtubeTitle": "Zum Verhältnis von Krise und Kritik – Ein Vortrag von Gerhard Stapelfeldt (2009)",
+    "matchScore": 0.92
   },
   {
     "id": "2d43a68262cfb301",
@@ -41905,14 +41901,16 @@
   },
   {
     "id": "39bc467d0b7f6fc3",
-    "title": "Proletariat? Klasse? Revolution? Eine Debatte zwischen Joachim Bruhn (ISF) & Philipp Schweizer (SJD)",
+    "title": "Joachim Bruhn – Philipp Schweizer – Proletariat Klasse Revolution",
     "name": "Joachim_Bruhn-Philipp_Schweizer-Proletariat_Klasse_Revolution.MP3",
     "url": "https://audioarchiv.k23.in/Referate/Joachim_Bruhn/Joachim_Bruhn-Philipp_Schweizer-Proletariat_Klasse_Revolution.MP3",
     "folder": "Referate/Joachim_Bruhn",
     "path": "Referate/Joachim_Bruhn/Joachim_Bruhn-Philipp_Schweizer-Proletariat_Klasse_Revolution.MP3",
     "displayPath": "Referate / Joachim Bruhn",
     "source": "K23 Audioarchiv",
-    "tags": [],
+    "tags": [
+      "Joachim Bruhn"
+    ],
     "size": "",
     "sizeBytes": 0,
     "dateLabel": "",
@@ -41920,8 +41918,8 @@
     "sortDate": "",
     "description": "",
     "youtubeUrl": "https://www.youtube.com/watch?v=L35aOObyPtI",
-    "youtubeTitle": "Proletariat? Klasse? Revolution? Eine Debatte zwischen Joachim Bruhn (ISF) & Philipp Schweizer (SJD)",
-    "matchScore": 0.92
+    "youtubeTitle": "Proletariat? Class? Revolution? A Debate between Joachim Bruhn (ISF) & Philipp Schweizer (SJD)",
+    "matchScore": 0.789
   },
   {
     "id": "97615f48e07f8b79",
@@ -42686,9 +42684,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=ufx1j-OrTDc",
-    "youtubeTitle": "Sozialpsychologische Perspektiven auf den Faschismus – Ein Vortrag von Dr Fiona Kalkstein (2025)",
-    "matchScore": 0.789
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "351843123705d94f",
@@ -43270,9 +43268,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=YwKdSoEE5qM",
-    "youtubeTitle": "Figuren dialektischen Hörens bei Benjamin – Ein Vortrag von Martin Mettin (2020)",
-    "matchScore": 0.805
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "25bcedab5907efc9",
@@ -44252,9 +44250,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=2VNpbKSQpTo",
-    "youtubeTitle": "Luxemburgs Kritik der \"nationalen Befreiung\" – Ein Vortrag von Olaf Kistenmacher (2024)",
-    "matchScore": 0.789
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "80212922c0fe21ad",
@@ -50207,7 +50205,7 @@
   },
   {
     "id": "c2ef3ba0c7f2d07a",
-    "title": "Lars Quadfasel – Die Wahrheit des Unbewussten Zur Eigenart der psychoanalytischen Erkenntnis",
+    "title": "Die Wahrheit des Unbewussten: Zur Eigenart der psychoanalytischen Erkenntnis (2007)",
     "name": "Lars_Quadfasel-Die_Wahrheit_des_Unbewussten.Zur_Eigenart_der_psychoanalytischen_Erkenntnis.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Lars_Quadfasel/Lars_Quadfasel-Die_Wahrheit_des_Unbewussten.Zur_Eigenart_der_psychoanalytischen_Erkenntnis.mp3",
     "folder": "Referate/Lars_Quadfasel",
@@ -50215,7 +50213,6 @@
     "displayPath": "Referate / Lars Quadfasel",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Lars Quadfasel",
       "Psychoanalyse"
     ],
     "size": "",
@@ -50224,9 +50221,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=r987rxH0dak",
+    "youtubeTitle": "Die Wahrheit des Unbewussten: Zur Eigenart der psychoanalytischen Erkenntnis (2007)",
+    "matchScore": 0.882
   },
   {
     "id": "5b0f223714061d38",
@@ -51388,7 +51385,7 @@
   },
   {
     "id": "8be23baa88c0a48d",
-    "title": "Walter Benjamins Geschichtsphilosophie",
+    "title": "Über Walter Benjamins Geschichtsphilosophie (2008)",
     "name": "Walter_Benjamins_Geschichtsphilosophie.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Marcus_Hawel/Walter_Benjamins_Geschichtsphilosophie.mp3",
     "folder": "Referate/Marcus_Hawel",
@@ -51404,9 +51401,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=u31VK4uXc18",
+    "youtubeTitle": "Über Walter Benjamins Geschichtsphilosophie (2008)",
+    "matchScore": 0.93
   },
   {
     "id": "d61597ea3400c321",
@@ -54429,7 +54426,7 @@
   },
   {
     "id": "d6603d5b676fa663",
-    "title": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
+    "title": "Entkorkte Flaschenpost – Kritische Theorie und Student innenbewegung 1",
     "name": "Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_1.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Roger_Behrens/Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_1.mp3",
     "folder": "Referate/Roger_Behrens",
@@ -54437,9 +54434,8 @@
     "displayPath": "Referate / Roger Behrens",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Adorno",
       "Kritische Theorie",
-      "Marcuse",
+      "Entkorkte Flaschenpost",
       "Roger Behrens"
     ],
     "size": "",
@@ -54448,13 +54444,13 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=EOYzWslJckI",
-    "youtubeTitle": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "5c68a9fdb1412882",
-    "title": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
+    "title": "Entkorkte Flaschenpost – Kritische Theorie und Student innenbewegung 2",
     "name": "Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_2.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Roger_Behrens/Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_2.mp3",
     "folder": "Referate/Roger_Behrens",
@@ -54462,9 +54458,8 @@
     "displayPath": "Referate / Roger Behrens",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Adorno",
       "Kritische Theorie",
-      "Marcuse",
+      "Entkorkte Flaschenpost",
       "Roger Behrens"
     ],
     "size": "",
@@ -54473,9 +54468,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=EOYzWslJckI",
-    "youtubeTitle": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "9f51f30c877d678e",
@@ -57346,7 +57341,7 @@
   },
   {
     "id": "476a4a953bade7a7",
-    "title": "Left in Darkness: Die Linke, der Islamismus & die Frage der globalen Solidarität | Podium (2024)",
+    "title": "Marx & die Kritik des Rechts – Ein Podium mit Christoph Menke & André Kistner (2015)",
     "name": "20_podium.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Traditionalit%C3%A4t_und_Aktualit%C3%A4t/20_podium.mp3",
     "folder": "Referate/Traditionalität_und_Aktualität",
@@ -57354,7 +57349,8 @@
     "displayPath": "Referate / Traditionalität und Aktualität",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Islamismus"
+      "Christoph Menke",
+      "Marx"
     ],
     "size": "",
     "sizeBytes": 0,
@@ -57362,8 +57358,8 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=4ccOSjhdd40",
-    "youtubeTitle": "Left in Darkness: Die Linke, der Islamismus & die Frage der globalen Solidarität | Podium (2024)",
+    "youtubeUrl": "https://www.youtube.com/watch?v=-VwkdxIbK8g",
+    "youtubeTitle": "Marx & die Kritik des Rechts – Ein Podium mit Christoph Menke & André Kistner (2015)",
     "matchScore": 0.92
   },
   {
@@ -57635,7 +57631,7 @@
   },
   {
     "id": "3b56c33df55c16d2",
-    "title": "Kritik der Naturwissenschaften – Ein Vortrag von Dr Zunke (2017)",
+    "title": "Critique of the natural sciences – A lecture by Dr Zunke (2017)",
     "name": "07_zunke_diskussion.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Traditionalit%C3%A4t_und_Aktualit%C3%A4t/07_zunke_diskussion.mp3",
     "folder": "Referate/Traditionalität_und_Aktualität",
@@ -57650,12 +57646,12 @@
     "sortDate": "",
     "description": "",
     "youtubeUrl": "https://www.youtube.com/watch?v=nme7JCAzc88",
-    "youtubeTitle": "Kritik der Naturwissenschaften – Ein Vortrag von Dr Zunke (2017)",
+    "youtubeTitle": "Critique of the natural sciences – A lecture by Dr Zunke (2017)",
     "matchScore": 0.92
   },
   {
     "id": "881502d35677ebb1",
-    "title": "Kritik der Naturwissenschaften – Ein Vortrag von Dr Zunke (2017)",
+    "title": "Critique of the natural sciences – A lecture by Dr Zunke (2017)",
     "name": "06_zunke_vortrag.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Traditionalit%C3%A4t_und_Aktualit%C3%A4t/06_zunke_vortrag.mp3",
     "folder": "Referate/Traditionalität_und_Aktualität",
@@ -57670,7 +57666,7 @@
     "sortDate": "",
     "description": "",
     "youtubeUrl": "https://www.youtube.com/watch?v=nme7JCAzc88",
-    "youtubeTitle": "Kritik der Naturwissenschaften – Ein Vortrag von Dr Zunke (2017)",
+    "youtubeTitle": "Critique of the natural sciences – A lecture by Dr Zunke (2017)",
     "matchScore": 0.92
   },
   {
