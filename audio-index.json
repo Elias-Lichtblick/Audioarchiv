@@ -1134,7 +1134,7 @@
   },
   {
     "id": "9b3a0ddf8d0e56d4",
-    "title": "Die Arbeit, der Wert, die Krise – Podium mit Moishe Postone, Ernst Lohoff & Joachim Bruhn (2000)",
+    "title": "Postone, Lohoff, Bruhn – Die Arbeit, der Wert, die Krise (1)",
     "name": "Postone,_Lohoff,_Bruhn-Die_Arbeit,_der_Wert,_die_Krise_(1).mp3",
     "url": "https://audioarchiv.k23.in/Radio/Context_XXI-Cafe_Critique/Postone%2C_Lohoff%2C_Bruhn-Die_Arbeit%2C_der_Wert%2C_die_Krise_%281%29.mp3",
     "folder": "Radio/Context_XXI-Cafe_Critique",
@@ -1151,13 +1151,13 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=XKTutsPETgY",
-    "youtubeTitle": "Die Arbeit, der Wert, die Krise – Podium mit Moishe Postone, Ernst Lohoff & Joachim Bruhn (2000)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "3e7e7253923fd4a7",
-    "title": "Die Arbeit, der Wert, die Krise – Podium mit Moishe Postone, Ernst Lohoff & Joachim Bruhn (2000)",
+    "title": "Postone, Lohoff, Bruhn – Die Arbeit, der Wert, die Krise (2)",
     "name": "Postone,_Lohoff,_Bruhn-Die_Arbeit,_der_Wert,_die_Krise_(2).mp3",
     "url": "https://audioarchiv.k23.in/Radio/Context_XXI-Cafe_Critique/Postone%2C_Lohoff%2C_Bruhn-Die_Arbeit%2C_der_Wert%2C_die_Krise_%282%29.mp3",
     "folder": "Radio/Context_XXI-Cafe_Critique",
@@ -1174,9 +1174,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=XKTutsPETgY",
-    "youtubeTitle": "Die Arbeit, der Wert, die Krise – Podium mit Moishe Postone, Ernst Lohoff & Joachim Bruhn (2000)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "5dc6df32cec74a33",
@@ -26878,7 +26878,7 @@
   },
   {
     "id": "f172ea1408c7f298",
-    "title": "Prozess der Befreiung: Marx, Spinoza & die Bedingungen eines freien Gemeinwesens",
+    "title": "Karl Reitter – Prozesse der Befreiung – Marx, Spinoza und die Bedingungen eines freien Gemeinwesens",
     "name": "Karl_Reitter-Prozesse_der_Befreiung-Marx,_Spinoza_und_die_Bedingungen_eines_freien_Gemeinwesens.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Karl_Reitter-Prozesse_der_Befreiung-Marx%2C_Spinoza_und_die_Bedingungen_eines_freien_Gemeinwesens.mp3",
     "folder": "Referate",
@@ -26886,6 +26886,7 @@
     "displayPath": "Referate",
     "source": "K23 Audioarchiv",
     "tags": [
+      "Karl Reitter",
       "Marx"
     ],
     "size": "",
@@ -26894,9 +26895,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=QuFD9WsUiBg",
-    "youtubeTitle": "Prozess der Befreiung: Marx, Spinoza & die Bedingungen eines freien Gemeinwesens",
-    "matchScore": 0.894
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "12bac8a85dde6c7e",
@@ -29228,7 +29229,7 @@
   },
   {
     "id": "5d20e51c838d5e76",
-    "title": "Darum Negative Dialektik – Ein Vortrag von Thomas Maul",
+    "title": "Thomas Maul – Darum Negative Dialektik",
     "name": "Thomas_Maul-Darum_negative_Dialektik.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Thomas_Maul-Darum_negative_Dialektik.mp3",
     "folder": "Referate",
@@ -29237,8 +29238,8 @@
     "source": "K23 Audioarchiv",
     "tags": [
       "Kritische Theorie",
-      "Darum Negative Dialektik",
-      "Dialektik"
+      "Dialektik",
+      "Thomas Maul"
     ],
     "size": "",
     "sizeBytes": 0,
@@ -29246,9 +29247,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=GAnOYcvi86U",
-    "youtubeTitle": "Darum Negative Dialektik – Ein Vortrag von Thomas Maul",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "4100ceb611d78df2",
@@ -30816,7 +30817,7 @@
   },
   {
     "id": "bdc973c99d3ccb99",
-    "title": "Mikhail Alexandrovich Bakunin | Explosion of Global Antisemitism (51)",
+    "title": "Michail Alexandrowitsch Bakunin | Explosion des globalen Antisemitismus (51)",
     "name": "01-bakunin.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Anarchismus/Libert%E4re%20Reihe/01-bakunin.mp3",
     "folder": "Referate/Anarchismus/Libert�re Reihe",
@@ -30824,7 +30825,8 @@
     "displayPath": "Referate / Anarchismus / Libert�re Reihe",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Anarchismus"
+      "Anarchismus",
+      "Antisemitismus"
     ],
     "size": "",
     "sizeBytes": 0,
@@ -30833,7 +30835,7 @@
     "sortDate": "",
     "description": "",
     "youtubeUrl": "https://www.youtube.com/watch?v=XpyFIPMwtXU",
-    "youtubeTitle": "Mikhail Alexandrovich Bakunin | Explosion of Global Antisemitism (51)",
+    "youtubeTitle": "Michail Alexandrowitsch Bakunin | Explosion des globalen Antisemitismus (51)",
     "matchScore": 0.92
   },
   {
@@ -30861,7 +30863,7 @@
   },
   {
     "id": "c315c3ae073dd69d",
-    "title": "On the Critique of Lenin – A Lecture by Raban Witt (2014)",
+    "title": "Zur Kritik an Lenin – Ein Vortrag von Raban Witt (2014)",
     "name": "10-lenin.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Anarchismus/Libert%E4re%20Reihe/10-lenin.mp3",
     "folder": "Referate/Anarchismus/Libert�re Reihe",
@@ -30878,7 +30880,7 @@
     "sortDate": "",
     "description": "",
     "youtubeUrl": "https://www.youtube.com/watch?v=4fXkGQ6dUBo",
-    "youtubeTitle": "On the Critique of Lenin – A Lecture by Raban Witt (2014)",
+    "youtubeTitle": "Zur Kritik an Lenin – Ein Vortrag von Raban Witt (2014)",
     "matchScore": 0.92
   },
   {
@@ -37891,9 +37893,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=aTpNl7GF1K0",
-    "youtubeTitle": "Die Abwesenheit des Souveräns: Die Eurokrise & der Anti – EU – Populismus – Vortrag von Dr Scheit(2013)",
-    "matchScore": 0.805
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "dbfa2b201de0af95",
@@ -38837,43 +38839,47 @@
   },
   {
     "id": "a452f0311be8ad0d",
-    "title": "Ohne weitere Bestimmung Über die notwendige Vergangenheit des Glücks – Ein Vortrag von Magnus Klaue",
+    "title": "Magnus Klaue – Ohne weitere Bestimmung",
     "name": "Magnus_Klaue-Ohne_weitere_Bestimmung.mp3",
     "url": "https://audioarchiv.k23.in/Referate/HummelAntifa/Maiwochen_2012/Magnus_Klaue-Ohne_weitere_Bestimmung.mp3",
     "folder": "Referate/HummelAntifa/Maiwochen_2012",
     "path": "Referate/HummelAntifa/Maiwochen_2012/Magnus_Klaue-Ohne_weitere_Bestimmung.mp3",
     "displayPath": "Referate / Hummel Antifa / Maiwochen 2012",
     "source": "K23 Audioarchiv",
-    "tags": [],
+    "tags": [
+      "Magnus Klaue"
+    ],
     "size": "",
     "sizeBytes": 0,
     "dateLabel": "",
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=_W3wt9Wdy-c",
-    "youtubeTitle": "Ohne weitere Bestimmung Über die notwendige Vergangenheit des Glücks – Ein Vortrag von Magnus Klaue",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "02134d5e16781adf",
-    "title": "Ohne weitere Bestimmung Über die notwendige Vergangenheit des Glücks – Ein Vortrag von Magnus Klaue",
+    "title": "Magnus Klaue – Über die notwendige Vergangenheit des Gluecks",
     "name": "Magnus_Klaue-Ueber_die_notwendige_Vergangenheit_des_Gluecks.mp3",
     "url": "https://audioarchiv.k23.in/Referate/HummelAntifa/Maiwochen_2012/Magnus_Klaue-Ueber_die_notwendige_Vergangenheit_des_Gluecks.mp3",
     "folder": "Referate/HummelAntifa/Maiwochen_2012",
     "path": "Referate/HummelAntifa/Maiwochen_2012/Magnus_Klaue-Ueber_die_notwendige_Vergangenheit_des_Gluecks.mp3",
     "displayPath": "Referate / Hummel Antifa / Maiwochen 2012",
     "source": "K23 Audioarchiv",
-    "tags": [],
+    "tags": [
+      "Magnus Klaue"
+    ],
     "size": "",
     "sizeBytes": 0,
     "dateLabel": "",
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=_W3wt9Wdy-c",
-    "youtubeTitle": "Ohne weitere Bestimmung Über die notwendige Vergangenheit des Glücks – Ein Vortrag von Magnus Klaue",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "d21b762f30421e29",
@@ -38900,23 +38906,25 @@
   },
   {
     "id": "fce6a65a6a0cc5e4",
-    "title": "Ohne weitere Bestimmung Über die notwendige Vergangenheit des Glücks – Ein Vortrag von Magnus Klaue",
+    "title": "Magnus Klaue – Über die notwendige Vergangenheit des Gluecks",
     "name": "Magnus_Klaue-Ueber_die_notwendige_Vergangenheit_des_Gluecks.mp3",
     "url": "https://audioarchiv.k23.in/Referate/HUmmel_Antifa_Berlin/Magnus_Klaue-Ueber_die_notwendige_Vergangenheit_des_Gluecks.mp3",
     "folder": "Referate/HUmmel_Antifa_Berlin",
     "path": "Referate/HUmmel_Antifa_Berlin/Magnus_Klaue-Ueber_die_notwendige_Vergangenheit_des_Gluecks.mp3",
     "displayPath": "Referate / HUmmel Antifa Berlin",
     "source": "K23 Audioarchiv",
-    "tags": [],
+    "tags": [
+      "Magnus Klaue"
+    ],
     "size": "",
     "sizeBytes": 0,
     "dateLabel": "",
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=_W3wt9Wdy-c",
-    "youtubeTitle": "Ohne weitere Bestimmung Über die notwendige Vergangenheit des Glücks – Ein Vortrag von Magnus Klaue",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "fda944c92d957049",
@@ -46402,7 +46410,7 @@
   },
   {
     "id": "787a3e9886e59494",
-    "title": "Lukas – Holfeld Hoelderlin und die Versteinerung der Revolutionaere",
+    "title": "Hölderlin & die Versteinerung der Revolutionäre – Ein Vortrag von Lukas Holfeld (2013)",
     "name": "Lukas-Holfeld_Hoelderlin_und_die_Versteinerung_der_Revolutionaere.MP3",
     "url": "https://audioarchiv.k23.in/Referate/Kritische_Interventionen_Halle/Kunst_2013/Lukas-Holfeld_Hoelderlin_und_die_Versteinerung_der_Revolutionaere.MP3",
     "folder": "Referate/Kritische_Interventionen_Halle/Kunst_2013",
@@ -46416,9 +46424,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=H2NZx1_styo",
+    "youtubeTitle": "Hölderlin & die Versteinerung der Revolutionäre – Ein Vortrag von Lukas Holfeld (2013)",
+    "matchScore": 0.92
   },
   {
     "id": "6dbf79f52e1d146c",
@@ -46436,9 +46444,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=H2NZx1_styo",
+    "youtubeTitle": "Hölderlin & die Versteinerung der Revolutionäre – Ein Vortrag von Lukas Holfeld (2013)",
+    "matchScore": 0.767
   },
   {
     "id": "db6bd661ad400512",
@@ -54422,7 +54430,7 @@
   },
   {
     "id": "d6603d5b676fa663",
-    "title": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
+    "title": "Entkorkte Flaschenpost – Kritische Theorie und Student innenbewegung 1",
     "name": "Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_1.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Roger_Behrens/Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_1.mp3",
     "folder": "Referate/Roger_Behrens",
@@ -54430,9 +54438,8 @@
     "displayPath": "Referate / Roger Behrens",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Adorno",
       "Kritische Theorie",
-      "Marcuse",
+      "Entkorkte Flaschenpost",
       "Roger Behrens"
     ],
     "size": "",
@@ -54441,13 +54448,13 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=EOYzWslJckI",
-    "youtubeTitle": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "5c68a9fdb1412882",
-    "title": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
+    "title": "Entkorkte Flaschenpost – Kritische Theorie und Student innenbewegung 2",
     "name": "Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_2.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Roger_Behrens/Entkorkte_Flaschenpost-Kritische_Theorie_und_Student_innenbewegung_2.mp3",
     "folder": "Referate/Roger_Behrens",
@@ -54455,9 +54462,8 @@
     "displayPath": "Referate / Roger Behrens",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Adorno",
       "Kritische Theorie",
-      "Marcuse",
+      "Entkorkte Flaschenpost",
       "Roger Behrens"
     ],
     "size": "",
@@ -54466,9 +54472,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=EOYzWslJckI",
-    "youtubeTitle": "Entkorkte Flaschenpost: Über Adorno, Marcuse, Kritische Theorie & Student innenbewegung (2009)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "9f51f30c877d678e",
@@ -56446,7 +56452,7 @@
   },
   {
     "id": "51beb2041714b439",
-    "title": "Kritische Theorie des Zionismus & der Antizionismus der Linken – Vortrag von Stephan Grigat (2018)",
+    "title": "Kritische Theorie des Zionismus – Ein Vortrag von Stephan Grigat (2009)",
     "name": "Stephan_Grigat-Kritische_Theorie_des_Zionismus.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Tjark_Kunstreich/Quer_zur_Wirklichkeit-Ringvorlesung_KT-2009/Stephan_Grigat-Kritische_Theorie_des_Zionismus.mp3",
     "folder": "Referate/Tjark_Kunstreich/Quer_zur_Wirklichkeit-Ringvorlesung_KT-2009",
@@ -56464,8 +56470,8 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=JlGNPntyn_s",
-    "youtubeTitle": "Kritische Theorie des Zionismus & der Antizionismus der Linken – Vortrag von Stephan Grigat (2018)",
+    "youtubeUrl": "https://www.youtube.com/watch?v=JqthEnm_Gnc",
+    "youtubeTitle": "Kritische Theorie des Zionismus – Ein Vortrag von Stephan Grigat (2009)",
     "matchScore": 0.92
   },
   {
@@ -57167,7 +57173,7 @@
   },
   {
     "id": "aa847c68b18e5966",
-    "title": "Marx & the Critique of Law – A Panel with Christoph Menke & André Kistner (2015)",
+    "title": "Marx & die Kritik des Rechts – Ein Podium mit Christoph Menke & André Kistner (2015)",
     "name": "13_diskussion_menke.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Traditionalit%C3%A4t_und_Aktualit%C3%A4t/13_diskussion_menke.mp3",
     "folder": "Referate/Traditionalität_und_Aktualität",
@@ -57175,6 +57181,7 @@
     "displayPath": "Referate / Traditionalität und Aktualität",
     "source": "K23 Audioarchiv",
     "tags": [
+      "Christoph Menke",
       "Marx"
     ],
     "size": "",
@@ -57184,7 +57191,7 @@
     "sortDate": "",
     "description": "",
     "youtubeUrl": "https://www.youtube.com/watch?v=-VwkdxIbK8g",
-    "youtubeTitle": "Marx & the Critique of Law – A Panel with Christoph Menke & André Kistner (2015)",
+    "youtubeTitle": "Marx & die Kritik des Rechts – Ein Podium mit Christoph Menke & André Kistner (2015)",
     "matchScore": 0.92
   },
   {
@@ -57544,7 +57551,7 @@
   },
   {
     "id": "b1abb47a2c80385c",
-    "title": "Marx & the Critique of Law – A Panel with Christoph Menke & André Kistner (2015)",
+    "title": "Marx & die Kritik des Rechts – Ein Podium mit Christoph Menke & André Kistner (2015)",
     "name": "12_vortrag_menke.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Traditionalit%C3%A4t_und_Aktualit%C3%A4t/12_vortrag_menke.mp3",
     "folder": "Referate/Traditionalität_und_Aktualität",
@@ -57552,6 +57559,7 @@
     "displayPath": "Referate / Traditionalität und Aktualität",
     "source": "K23 Audioarchiv",
     "tags": [
+      "Christoph Menke",
       "Marx"
     ],
     "size": "",
@@ -57561,7 +57569,7 @@
     "sortDate": "",
     "description": "",
     "youtubeUrl": "https://www.youtube.com/watch?v=-VwkdxIbK8g",
-    "youtubeTitle": "Marx & the Critique of Law – A Panel with Christoph Menke & André Kistner (2015)",
+    "youtubeTitle": "Marx & die Kritik des Rechts – Ein Podium mit Christoph Menke & André Kistner (2015)",
     "matchScore": 0.92
   },
   {
@@ -59450,9 +59458,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=PHSz1No03KA",
-    "youtubeTitle": "Folter & Vernichtung Jean Amérys immanente Kritik an der Philosophie Jean – Paul Sartres (2012)",
-    "matchScore": 0.865
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "358370661239a85b",
