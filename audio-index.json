@@ -24086,9 +24086,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=PjrnUrtQL_0",
-    "youtubeTitle": "Der Begriff der Freiheit bei Hegel & Marx – Ein Vortrag von Prof Dr Arndt (2016)",
-    "matchScore": 0.789
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "25481d2eec8dd020",
@@ -30816,7 +30816,7 @@
   },
   {
     "id": "bdc973c99d3ccb99",
-    "title": "Mikhail Alexandrovich Bakunin | Explosion of Global Antisemitism (51)",
+    "title": "Michail Alexandrowitsch Bakunin | Explosion des globalen Antisemitismus (51)",
     "name": "01-bakunin.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Anarchismus/Libert%E4re%20Reihe/01-bakunin.mp3",
     "folder": "Referate/Anarchismus/Libert�re Reihe",
@@ -30824,7 +30824,8 @@
     "displayPath": "Referate / Anarchismus / Libert�re Reihe",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Anarchismus"
+      "Anarchismus",
+      "Antisemitismus"
     ],
     "size": "",
     "sizeBytes": 0,
@@ -30833,7 +30834,7 @@
     "sortDate": "",
     "description": "",
     "youtubeUrl": "https://www.youtube.com/watch?v=XpyFIPMwtXU",
-    "youtubeTitle": "Mikhail Alexandrovich Bakunin | Explosion of Global Antisemitism (51)",
+    "youtubeTitle": "Michail Alexandrowitsch Bakunin | Explosion des globalen Antisemitismus (51)",
     "matchScore": 0.92
   },
   {
@@ -33577,23 +33578,25 @@
   },
   {
     "id": "74cd8cea514626a2",
-    "title": "Hannes – heer – mein – 68",
+    "title": "Mein 1968 – Ein Gespräch mit Hannes Heer (2018)",
     "name": "hannes-heer-mein-68.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Das_Unmoegliche_Verlangen_2018/hannes-heer-mein-68.mp3",
     "folder": "Referate/Das_Unmoegliche_Verlangen_2018",
     "path": "Referate/Das_Unmoegliche_Verlangen_2018/hannes-heer-mein-68.mp3",
     "displayPath": "Referate / Das Unmoegliche Verlangen 2018",
     "source": "K23 Audioarchiv",
-    "tags": [],
+    "tags": [
+      "Hannes Heer"
+    ],
     "size": "",
     "sizeBytes": 0,
     "dateLabel": "",
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=pOLVReW8TnQ",
+    "youtubeTitle": "Mein 1968 – Ein Gespräch mit Hannes Heer (2018)",
+    "matchScore": 0.92
   },
   {
     "id": "6458c1bed19e9e76",
@@ -37784,7 +37787,7 @@
   },
   {
     "id": "14c2094b0197137a",
-    "title": "Adorno & Brecht – Ein Vortrag von Dr Gerhard Scheit (2011)",
+    "title": "Adorno & Brecht – A Lecture by Dr Gerhard Scheit (2011)",
     "name": "Gerhard_Scheit.Adorno_und_Brecht.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Gerhard_Scheit/Gerhard_Scheit.Adorno_und_Brecht.mp3",
     "folder": "Referate/Gerhard_Scheit",
@@ -37801,7 +37804,7 @@
     "sortDate": "",
     "description": "",
     "youtubeUrl": "https://www.youtube.com/watch?v=d-6qVDWPsCk",
-    "youtubeTitle": "Adorno & Brecht – Ein Vortrag von Dr Gerhard Scheit (2011)",
+    "youtubeTitle": "Adorno & Brecht – A Lecture by Dr Gerhard Scheit (2011)",
     "matchScore": 0.92
   },
   {
@@ -38083,9 +38086,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=RlJhjPU5EmM",
+    "youtubeTitle": "Dialektische Kritik der liberalen Aufklärung & bürgerlichen Revolution – Vortrag v Stapelfeldt",
+    "matchScore": 0.789
   },
   {
     "id": "39790246a9d2ac67",
@@ -46400,7 +46403,7 @@
   },
   {
     "id": "787a3e9886e59494",
-    "title": "Lukas – Holfeld Hoelderlin und die Versteinerung der Revolutionaere",
+    "title": "Hölderlin & die Versteinerung der Revolutionäre – Ein Vortrag von Lukas Holfeld (2013)",
     "name": "Lukas-Holfeld_Hoelderlin_und_die_Versteinerung_der_Revolutionaere.MP3",
     "url": "https://audioarchiv.k23.in/Referate/Kritische_Interventionen_Halle/Kunst_2013/Lukas-Holfeld_Hoelderlin_und_die_Versteinerung_der_Revolutionaere.MP3",
     "folder": "Referate/Kritische_Interventionen_Halle/Kunst_2013",
@@ -46414,9 +46417,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=H2NZx1_styo",
+    "youtubeTitle": "Hölderlin & die Versteinerung der Revolutionäre – Ein Vortrag von Lukas Holfeld (2013)",
+    "matchScore": 0.92
   },
   {
     "id": "6dbf79f52e1d146c",
@@ -46434,9 +46437,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=H2NZx1_styo",
+    "youtubeTitle": "Hölderlin & die Versteinerung der Revolutionäre – Ein Vortrag von Lukas Holfeld (2013)",
+    "matchScore": 0.767
   },
   {
     "id": "db6bd661ad400512",
@@ -51756,7 +51759,7 @@
   },
   {
     "id": "88c72324474ce4e3",
-    "title": "Joachim Hirsch – Form und Geschichte des kapitalistischen Staates",
+    "title": "Form & Geschichte des kapitalistischen Staates – Vortrag von Joachim Hirsch (unvollständig)",
     "name": "Joachim_Hirsch-Form_und_Geschichte_des_kapitalistischen_Staates.mp3",
     "url": "https://audioarchiv.k23.in/Referate/MarxExpedition-Leipzig/2012/Joachim_Hirsch-Form_und_Geschichte_des_kapitalistischen_Staates.mp3",
     "folder": "Referate/MarxExpedition-Leipzig/2012",
@@ -51764,7 +51767,6 @@
     "displayPath": "Referate / Marx Expedition – Leipzig / 2012",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Joachim Hirsch",
       "Kapitalismus",
       "Marx"
     ],
@@ -51774,9 +51776,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "",
-    "youtubeTitle": "",
-    "matchScore": 0.0
+    "youtubeUrl": "https://www.youtube.com/watch?v=g11rNft6ht8",
+    "youtubeTitle": "Form & Geschichte des kapitalistischen Staates – Vortrag von Joachim Hirsch (unvollständig)",
+    "matchScore": 0.92
   },
   {
     "id": "866780204cc9f5f9",
@@ -58096,7 +58098,7 @@
   },
   {
     "id": "38335e09eec641ab",
-    "title": "Die Corona – Krise & die Krisenhaftigkeit des Kapitalismus – Ein Gespräch mit Thomas Konicz (2020)",
+    "title": "Fr 20 Krisenhaftigkeit Des Kapitalismus",
     "name": "Fr20KrisenhaftigkeitDesKapitalismus.mp3",
     "url": "https://audioarchiv.k23.in/Referate/Ums_Ganze_Kongress_Dez_2010/Fr20KrisenhaftigkeitDesKapitalismus.mp3",
     "folder": "Referate/Ums_Ganze_Kongress_Dez_2010",
@@ -58104,8 +58106,7 @@
     "displayPath": "Referate / Ums Ganze Kongress Dez 2010",
     "source": "K23 Audioarchiv",
     "tags": [
-      "Kapitalismus",
-      "Thomas Konicz"
+      "Kapitalismus"
     ],
     "size": "",
     "sizeBytes": 0,
@@ -58113,9 +58114,9 @@
     "dateIso": "",
     "sortDate": "",
     "description": "",
-    "youtubeUrl": "https://www.youtube.com/watch?v=RZIdZYzt2ms",
-    "youtubeTitle": "Die Corona – Krise & die Krisenhaftigkeit des Kapitalismus – Ein Gespräch mit Thomas Konicz (2020)",
-    "matchScore": 0.92
+    "youtubeUrl": "",
+    "youtubeTitle": "",
+    "matchScore": 0.0
   },
   {
     "id": "fa808496947b0998",
