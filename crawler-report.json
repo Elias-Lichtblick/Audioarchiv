@@ -1,9 +1,27 @@
 {
   "tracks": 2711,
   "videos": 500,
-  "enriched": 85,
-  "title_replaced": 66,
+  "enriched": 109,
+  "title_replaced": 78,
   "matches": [
+    {
+      "audio": "Der ehrbare Antisemitismus (G Scheit, M Holmes)",
+      "youtube": "Der ehrbare Antisemitismus: Über Jean Améry – Ein Vortrag von Dr Scheit & Holmes (2002)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=PCPBy0-Dl9s"
+    },
+    {
+      "audio": "Postone, Lohoff, Bruhn – Die Arbeit, der Wert, die Krise (1)",
+      "youtube": "Die Arbeit, der Wert, die Krise – Podium mit Moishe Postone, Ernst Lohoff & Joachim Bruhn (2000)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=XKTutsPETgY"
+    },
+    {
+      "audio": "Postone, Lohoff, Bruhn – Die Arbeit, der Wert, die Krise (2)",
+      "youtube": "Die Arbeit, der Wert, die Krise – Podium mit Moishe Postone, Ernst Lohoff & Joachim Bruhn (2000)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=XKTutsPETgY"
+    },
     {
       "audio": "Die Revolution in der Revolution",
       "youtube": "Reformation – Revolution – Transformation: Preserving, Changing & Overcoming (2025)",
@@ -48,19 +66,19 @@
     },
     {
       "audio": "Kritische Theorie",
-      "youtube": "Wozu noch Kritische Theorie – Ein Vortrag von Detlev Claussen (2014)",
+      "youtube": "Kritische Theorie: Wo bleibt die Praxis? – Ein Vortrag von Robert Kurz (2003)",
       "score": 0.93,
-      "url": "https://www.youtube.com/watch?v=ZCYKKmZEln4"
+      "url": "https://www.youtube.com/watch?v=3HddWK_T1EM"
     },
     {
       "audio": "KRITISCHE – THEORIE",
-      "youtube": "Wozu noch Kritische Theorie – Ein Vortrag von Detlev Claussen (2014)",
+      "youtube": "Kritische Theorie: Wo bleibt die Praxis? – Ein Vortrag von Robert Kurz (2003)",
       "score": 0.93,
-      "url": "https://www.youtube.com/watch?v=ZCYKKmZEln4"
+      "url": "https://www.youtube.com/watch?v=3HddWK_T1EM"
     },
     {
       "audio": "Mats",
-      "youtube": "How Capitalist Was Socialism? – A Lecture by Rüdiger Mats (2010)",
+      "youtube": "Wie kapitalistisch war der Sozialismus? – Ein Vortrag von Rüdiger Mats (2010)",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=_0vzQU9On_c"
     },
@@ -87,6 +105,12 @@
       "youtube": "Leo Koflers Philosophie der Praxis – Zur Aktualität eines verdrängten Marxisten – Von Dr Jünke",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=WNsWhc67tc4"
+    },
+    {
+      "audio": "Diethard Behrens – Die Befreiung von der Knechtschaft",
+      "youtube": "Die Befreiung von der Knechtschaft? Diethard Behrens über die russische Revolution & Stalinismus",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=a9kllhy58R0"
     },
     {
       "audio": "Jan Feldmann – Pierre – Joseph Proudhon – Vater des Anarchismus – Antifeminist und Antisemit – 1",
@@ -119,6 +143,12 @@
       "url": "https://www.youtube.com/watch?v=QuFD9WsUiBg"
     },
     {
+      "audio": "Kerstin Stakemeier – Konstruktivismus als Realismus",
+      "youtube": "Konstruktivismus als Realismus – Ein Vortrag von Kerstin Stakemeier (2009)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=Z43cXarVhp4"
+    },
+    {
       "audio": "Lena Kirsch – Die Logik der Misogynie – 2018",
       "youtube": "Die Logik der Misogynie – Ein Vortrag von Lena Kirsch (2018)",
       "score": 0.92,
@@ -131,6 +161,18 @@
       "url": "https://www.youtube.com/watch?v=6z2ASo_csPw"
     },
     {
+      "audio": "Ruediger Mats Wie kapitalistisch war der Sozialismus",
+      "youtube": "Wie kapitalistisch war der Sozialismus? – Ein Vortrag von Rüdiger Mats (2010)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=_0vzQU9On_c"
+    },
+    {
+      "audio": "Rüdiger Mats – Wie kapitalistisch war der Sozialismus",
+      "youtube": "Wie kapitalistisch war der Sozialismus? – Ein Vortrag von Rüdiger Mats (2010)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=_0vzQU9On_c"
+    },
+    {
       "audio": "Tanja Kinzel Sexismus Und Antisemitismus",
       "youtube": "Wahn mit Weltbild: Zu Sexismus & Antisemitismus – Ein Vortrag von Tanja Kinzel (2010)",
       "score": 0.92,
@@ -141,12 +183,6 @@
       "youtube": "Konflikte um die Edition der Marx – Engels – Manuskripte (unvollständig)",
       "score": 0.767,
       "url": "https://www.youtube.com/watch?v=KLltKvoF3fQ"
-    },
-    {
-      "audio": "Thomas Maul – Darum Negative Dialektik",
-      "youtube": "Darum Negative Dialektik – Ein Vortrag von Thomas Maul",
-      "score": 0.92,
-      "url": "https://www.youtube.com/watch?v=GAnOYcvi86U"
     },
     {
       "audio": "Uli Krug – Der Protest gegen Stuttgart 21 als Spielwiese der Gegensouveränität",
@@ -162,13 +198,13 @@
     },
     {
       "audio": "Einfuehrung",
-      "youtube": "Die abstrakte Gewalt des Kapitals: Einführung in die Kritik der politischen Ökonomie (2018)",
+      "youtube": "Einführung Antisemitismuskritik & linker Antisemitismus | Ein Vortrag von Peter Schulz (2025)",
       "score": 0.92,
-      "url": "https://www.youtube.com/watch?v=iNnERo4VQRc"
+      "url": "https://www.youtube.com/watch?v=V0Rusuck7FU"
     },
     {
       "audio": "Lenin",
-      "youtube": "On the Critique of Lenin – A Lecture by Raban Witt (2014)",
+      "youtube": "Zur Kritik an Lenin – Ein Vortrag von Raban Witt (2014)",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=4fXkGQ6dUBo"
     },
@@ -177,6 +213,18 @@
       "youtube": "Subjektive & objektive Momente physikalischer Erkenntnis – Ein Vortrag von Jörg Huber (2014)",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=eP-oRBjfi8U"
+    },
+    {
+      "audio": "Just In Monday – Wissenschaft ohne Wert – Zur Kritik der VWL",
+      "youtube": "Die Wissenschaft ohne Wert: Zur Kritik der Volkswirtschaftslehre – Ein Vortrag von Just In Monday",
+      "score": 0.789,
+      "url": "https://www.youtube.com/watch?v=nkj8dAhZd7A"
+    },
+    {
+      "audio": "Clemens Nachtmann – Vom Altern antideutscher Kritik",
+      "youtube": "Vom Altern antideutscher Kritik: Über Fortschritt & Regression | Vortrag v Clemens Nachtmann (2013)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=sgUQm8MWeIs"
     },
     {
       "audio": "BBZN – Situationistische Internationale, Avantgarde und Klassenkampf 1",
@@ -209,6 +257,30 @@
       "url": "https://www.youtube.com/watch?v=SgQUZp1aaLA"
     },
     {
+      "audio": "Hannes – heer – mein – 68",
+      "youtube": "Mein 1968 – Ein Gespräch mit Hannes Heer (2018)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=pOLVReW8TnQ"
+    },
+    {
+      "audio": "Magnus Klaue – Adorno Sartre und die Sehnsucht nach der positiven Freiheit – 01 – – Vortrag",
+      "youtube": "Adorno, Sartre & die Sehnsucht nach der positiven Freiheit – Ein Vortrag von Dr Klaue (2011)",
+      "score": 0.805,
+      "url": "https://www.youtube.com/watch?v=z0YM0HthZ3A"
+    },
+    {
+      "audio": "Magnus Klaue – Adorno Sartre und die Sehnsucht nach der positiven Freiheit – 02 – – Diskussion",
+      "youtube": "Adorno, Sartre & die Sehnsucht nach der positiven Freiheit – Ein Vortrag von Dr Klaue (2011)",
+      "score": 0.805,
+      "url": "https://www.youtube.com/watch?v=z0YM0HthZ3A"
+    },
+    {
+      "audio": "Robert Kurz Zur Kritik der Arbeit",
+      "youtube": "Zur Kritik der Arbeit – Ein Vortrag von Robert Kurz (2005)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=Mn-qzWwcBkc"
+    },
+    {
       "audio": "Frigga Haug – Marx und der Feminismus",
       "youtube": "Marx & der Feminismus – Ein Vortrag von Dr Frigga Haug (2012)",
       "score": 0.92,
@@ -216,7 +288,7 @@
     },
     {
       "audio": "Gerhard Scheit Adorno und Brecht",
-      "youtube": "Adorno & Brecht – A Lecture by Dr Gerhard Scheit (2011)",
+      "youtube": "Adorno & Brecht – Ein Vortrag von Dr Gerhard Scheit (2011)",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=d-6qVDWPsCk"
     },
@@ -231,24 +303,6 @@
       "youtube": "Zum Verhältnis von Krise und Kritik – Ein Vortrag von Gerhard Stapelfeldt (2009)",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=XGIpVrkKU3Y"
-    },
-    {
-      "audio": "Magnus Klaue – Ohne weitere Bestimmung",
-      "youtube": "Ohne weitere Bestimmung Über die notwendige Vergangenheit des Glücks – Ein Vortrag von Magnus Klaue",
-      "score": 0.92,
-      "url": "https://www.youtube.com/watch?v=_W3wt9Wdy-c"
-    },
-    {
-      "audio": "Magnus Klaue – Über die notwendige Vergangenheit des Gluecks",
-      "youtube": "Ohne weitere Bestimmung Über die notwendige Vergangenheit des Glücks – Ein Vortrag von Magnus Klaue",
-      "score": 0.92,
-      "url": "https://www.youtube.com/watch?v=_W3wt9Wdy-c"
-    },
-    {
-      "audio": "Magnus Klaue – Über die notwendige Vergangenheit des Gluecks",
-      "youtube": "Ohne weitere Bestimmung Über die notwendige Vergangenheit des Glücks – Ein Vortrag von Magnus Klaue",
-      "score": 0.92,
-      "url": "https://www.youtube.com/watch?v=_W3wt9Wdy-c"
     },
     {
       "audio": "Vortrag Sarrazin",
@@ -287,6 +341,18 @@
       "url": "https://www.youtube.com/watch?v=0VpPwjdghds"
     },
     {
+      "audio": "Detlev Claussen – Geschichte ohne Klassenbewußtsein – Lukacs kurzes 20 Jahrhundert – Referat",
+      "youtube": "Geschichte ohne Klassenbewußtsein? Lukács’ kurzes 20 Jahrhundert Ein Vortrag von Detlev Claussen",
+      "score": 0.805,
+      "url": "https://www.youtube.com/watch?v=f7QfGRHQ2no"
+    },
+    {
+      "audio": "Detlev Claussen – Geschichte ohne Klassenbewußtsein – Lukacs kurzes 20 Jahrhundert – – – Diskussion",
+      "youtube": "Geschichte ohne Klassenbewußtsein? Lukács’ kurzes 20 Jahrhundert Ein Vortrag von Detlev Claussen",
+      "score": 0.805,
+      "url": "https://www.youtube.com/watch?v=f7QfGRHQ2no"
+    },
+    {
       "audio": "Andreas Pangritz – Martin Luther und die Juden – disk",
       "youtube": "Martin Luther & die Juden: War Luther Antisemit? – Ein Vortrag von Andreas Pangritz (2014)",
       "score": 0.767,
@@ -323,6 +389,24 @@
       "url": "https://www.youtube.com/watch?v=H2NZx1_styo"
     },
     {
+      "audio": "Martin – blumentritt – Der Begriff der Natur bei Marx und Adorno",
+      "youtube": "Begriff der Natur bei Marx & Adorno – Ein Vortrag von Martin Blumentritt (2015)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=pKU3LOmgEUo"
+    },
+    {
+      "audio": "Lars Quadfasel – Die Abgruende der Autonomie Zur Kritik von Freiheit und Subjektivitaet 1",
+      "youtube": "Die Abgründe der Autonomie: Zur Kritik von Freiheit & Subjektivität (2011)",
+      "score": 0.861,
+      "url": "https://www.youtube.com/watch?v=RlUIxIjBUlY"
+    },
+    {
+      "audio": "Lars Quadfasel – Die Abgruende der Autonomie Zur Kritik von Freiheit und Subjektivitaet 2",
+      "youtube": "Die Abgründe der Autonomie: Zur Kritik von Freiheit & Subjektivität (2011)",
+      "score": 0.861,
+      "url": "https://www.youtube.com/watch?v=RlUIxIjBUlY"
+    },
+    {
       "audio": "Sebastian Winter Geschlechterordnung",
       "youtube": "Die Geschlechterordnung und der Trieb – Ein Vortrag von Sebastian Winter (2016)",
       "score": 0.92,
@@ -333,6 +417,12 @@
       "youtube": "Wahnmachen: Eine Adoleszenzkrise des völkischen Protests – Vortrag von Tom Uhlig (2016)",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=upHWGQj7vuk"
+    },
+    {
+      "audio": "Kerstin Stakemeier – Konstruktivismus als Realismus",
+      "youtube": "Konstruktivismus als Realismus – Ein Vortrag von Kerstin Stakemeier (2009)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=Z43cXarVhp4"
     },
     {
       "audio": "Tilman Reitz – Utopie Spiel Menschenmaschine – Charles Fourier und die Avantgardebewegungen – 01 – – – Vortrag",
@@ -389,10 +479,28 @@
       "url": "https://www.youtube.com/watch?v=u31VK4uXc18"
     },
     {
+      "audio": "Alex Demirovic – Wie normativ ist die Marxsche Kritik der kapitalistischen Gesellschaft",
+      "youtube": "Wie normativ ist die Marx'sche Kritik der kapitalistischen Gesellschaft? – Vortrag v Alex Demirović",
+      "score": 0.778,
+      "url": "https://www.youtube.com/watch?v=CHuTAN-KZ2E"
+    },
+    {
+      "audio": "Joachim Hirsch – Form und Geschichte des kapitalistischen Staates",
+      "youtube": "Form & Geschichte des kapitalistischen Staates – Vortrag von Joachim Hirsch (unvollständig)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=g11rNft6ht8"
+    },
+    {
       "audio": "Michael Heinrich – Das Marxsche Kapital in Zeiten der Finanzkrise",
       "youtube": "Das Marx'sche \"Kapital\" in Zeiten der Finanzkrise – Ein Vortrag von Michael Heinrich (2012)",
       "score": 0.767,
       "url": "https://www.youtube.com/watch?v=TJ3kJI7lWU0"
+    },
+    {
+      "audio": "Christian Schmidt – Natur und Arbeit – Über die Rolle der Praxis bei Karl Marx",
+      "youtube": "Natur & Arbeit: Über die Rolle der Praxis bei Karl Marx – Vortrag von Christian Schmidt (incomplete)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=q_rldrXtmUw"
     },
     {
       "audio": "Kornelia Hafner – Zur Frage des Gebrauchswertfetischismus",
@@ -413,6 +521,12 @@
       "url": "https://www.youtube.com/watch?v=OqTUXL868to"
     },
     {
+      "audio": "Gerhard Stapelfeldt – Der Begriff der Natur in der Epoche des Liberalismus",
+      "youtube": "Der Begriff der Natur in der Epoche des Liberalismus – Ein Vortrag von Prof Dr Stapelfeldt (2013)",
+      "score": 0.789,
+      "url": "https://www.youtube.com/watch?v=fovO49IW5ZY"
+    },
+    {
       "audio": "Joerg Huber – Subjektive und objektive Momente physikalischer Erkenntnis – Anmerkungen",
       "youtube": "Subjektive & objektive Momente physikalischer Erkenntnis – Ein Vortrag von Jörg Huber (2014)",
       "score": 0.805,
@@ -423,6 +537,18 @@
       "youtube": "Subjektive & objektive Momente physikalischer Erkenntnis – Ein Vortrag von Jörg Huber (2014)",
       "score": 0.805,
       "url": "https://www.youtube.com/watch?v=eP-oRBjfi8U"
+    },
+    {
+      "audio": "Martin Blumentritt – Zum Begriff der Natur und der Wissenschaft bei Marx",
+      "youtube": "Begriff der Natur bei Marx & Adorno – Ein Vortrag von Martin Blumentritt (2015)",
+      "score": 0.789,
+      "url": "https://www.youtube.com/watch?v=pKU3LOmgEUo"
+    },
+    {
+      "audio": "Olaf Kistenmacher – Einf in die Kritik des Antiimperialismus Eine notwendige Erinnerung an Rosa Luxemburg",
+      "youtube": "Einführung in die Kritik des Antiimperialismus Eine notwendige Erinnerung an Rosa Luxemburg (2012)",
+      "score": 0.85,
+      "url": "https://www.youtube.com/watch?v=UWnG5CQ3vFw"
     },
     {
       "audio": "Diktatur der Angepassten",
@@ -461,6 +587,12 @@
       "url": "https://www.youtube.com/watch?v=G1ybOqerxcg"
     },
     {
+      "audio": "Stephan Grigat – Kritische Theorie des Zionismus",
+      "youtube": "Kritische Theorie des Zionismus & der Antizionismus der Linken – Vortrag von Stephan Grigat (2018)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=JlGNPntyn_s"
+    },
+    {
       "audio": "Diskussion baumann",
       "youtube": "Die situationistische Revolutionstheorie – Ein Vortrag von Dr Claus Baumann (2005)",
       "score": 0.92,
@@ -474,9 +606,9 @@
     },
     {
       "audio": "Podium",
-      "youtube": "Marx & die Kritik des Rechts – Ein Podium mit Christoph Menke & André Kistner (2015)",
+      "youtube": "Left in Darkness: Die Linke, der Islamismus & die Frage der globalen Solidarität | Podium (2024)",
       "score": 0.92,
-      "url": "https://www.youtube.com/watch?v=-VwkdxIbK8g"
+      "url": "https://www.youtube.com/watch?v=4ccOSjhdd40"
     },
     {
       "audio": "Vortrag baumann",
@@ -492,13 +624,13 @@
     },
     {
       "audio": "Zunke – – diskussion",
-      "youtube": "Critique of the natural sciences – A lecture by Dr Zunke (2017)",
+      "youtube": "Kritik der Naturwissenschaften – Ein Vortrag von Dr Zunke (2017)",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=nme7JCAzc88"
     },
     {
       "audio": "Zunke – – vortrag",
-      "youtube": "Critique of the natural sciences – A lecture by Dr Zunke (2017)",
+      "youtube": "Kritik der Naturwissenschaften – Ein Vortrag von Dr Zunke (2017)",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=nme7JCAzc88"
     },
@@ -509,10 +641,22 @@
       "url": "https://www.youtube.com/watch?v=5n6bnWbvwS4"
     },
     {
+      "audio": "Fr 20 Krisenhaftigkeit Des Kapitalismus",
+      "youtube": "Die Corona – Krise & die Krisenhaftigkeit des Kapitalismus – Ein Gespräch mit Thomas Konicz (2020)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=RZIdZYzt2ms"
+    },
+    {
       "audio": "Christian Schmidt – Revolution und Erloesung",
       "youtube": "Revolution und Erlösung: Zur Ideengeschichte des Kommunismus – Ein Gespräch mit Christian Schmidt",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=_r0jFPP0B1o"
+    },
+    {
+      "audio": "Gerhard Scheit – Folter und Vernichtung – Jean Amerys immanente Kritik an der Philosophie Jean – Paul Sartres",
+      "youtube": "Folter & Vernichtung Jean Amérys immanente Kritik an der Philosophie Jean – Paul Sartres (2012)",
+      "score": 0.865,
+      "url": "https://www.youtube.com/watch?v=PHSz1No03KA"
     }
   ]
 }
