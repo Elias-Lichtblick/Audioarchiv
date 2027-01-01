@@ -2,7 +2,7 @@
   "tracks": 2711,
   "videos": 500,
   "enriched": 128,
-  "title_replaced": 94,
+  "title_replaced": 95,
   "matches": [
     {
       "audio": "Der ehrbare Antisemitismus (G Scheit, M Holmes)",
@@ -257,16 +257,22 @@
       "url": "https://www.youtube.com/watch?v=FHbMAp6s0t8"
     },
     {
+      "audio": "Gerhard Stapelfeldt Kritik der Soziologie",
+      "youtube": "Kritik der Soziologie – Ein Vortrag von Prof Dr Gerhard Stapelfeldt (2014)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=54-gJ1Qurls"
+    },
+    {
       "audio": "Bakunin",
-      "youtube": "Michail Alexandrowitsch Bakunin | Explosion des globalen Antisemitismus (51)",
+      "youtube": "Mikhail Alexandrovich Bakunin | Explosion of Global Antisemitism (51)",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=XpyFIPMwtXU"
     },
     {
       "audio": "Einfuehrung",
-      "youtube": "Einführung Antisemitismuskritik & linker Antisemitismus | Ein Vortrag von Peter Schulz (2025)",
+      "youtube": "Die abstrakte Gewalt des Kapitals: Einführung in die Kritik der politischen Ökonomie (2018)",
       "score": 0.92,
-      "url": "https://www.youtube.com/watch?v=V0Rusuck7FU"
+      "url": "https://www.youtube.com/watch?v=iNnERo4VQRc"
     },
     {
       "audio": "Lenin",
@@ -285,12 +291,6 @@
       "youtube": "Die Wissenschaft ohne Wert: Zur Kritik der Volkswirtschaftslehre – Ein Vortrag von Just In Monday",
       "score": 0.789,
       "url": "https://www.youtube.com/watch?v=nkj8dAhZd7A"
-    },
-    {
-      "audio": "Clemens Nachtmann – Vom Altern antideutscher Kritik",
-      "youtube": "Vom Altern antideutscher Kritik: Über Fortschritt & Regression | Vortrag v Clemens Nachtmann (2013)",
-      "score": 0.92,
-      "url": "https://www.youtube.com/watch?v=sgUQm8MWeIs"
     },
     {
       "audio": "Leo Elser – Jargon der Israelkritik",
@@ -360,7 +360,7 @@
     },
     {
       "audio": "Gerhard Scheit Adorno und Brecht",
-      "youtube": "Adorno & Brecht – A Lecture by Dr Gerhard Scheit (2011)",
+      "youtube": "Adorno & Brecht – Ein Vortrag von Dr Gerhard Scheit (2011)",
       "score": 0.92,
       "url": "https://www.youtube.com/watch?v=d-6qVDWPsCk"
     },
@@ -387,6 +387,12 @@
       "youtube": "Dialektische Kritik der liberalen Aufklärung & bürgerlichen Revolution – Vortrag v Stapelfeldt",
       "score": 0.789,
       "url": "https://www.youtube.com/watch?v=RlJhjPU5EmM"
+    },
+    {
+      "audio": "Gerhard Stapelfeldt – Kritik der Soziologie",
+      "youtube": "Kritik der Soziologie – Ein Vortrag von Prof Dr Gerhard Stapelfeldt (2014)",
+      "score": 0.92,
+      "url": "https://www.youtube.com/watch?v=54-gJ1Qurls"
     },
     {
       "audio": "Zum Verhaeltnis von Krise und Kritik (Diskussion)",
@@ -503,12 +509,6 @@
       "url": "https://www.youtube.com/watch?v=H2NZx1_styo"
     },
     {
-      "audio": "Martin – blumentritt – Der Begriff der Natur bei Marx und Adorno",
-      "youtube": "Begriff der Natur bei Marx & Adorno – Ein Vortrag von Martin Blumentritt (2015)",
-      "score": 0.92,
-      "url": "https://www.youtube.com/watch?v=pKU3LOmgEUo"
-    },
-    {
       "audio": "Lars Quadfasel – Die Abgruende der Autonomie Zur Kritik von Freiheit und Subjektivitaet 1",
       "youtube": "Die Abgründe der Autonomie: Zur Kritik von Freiheit & Subjektivität (2011)",
       "score": 0.861,
@@ -587,6 +587,12 @@
       "url": "https://www.youtube.com/watch?v=9YoPGyNWo78"
     },
     {
+      "audio": "Walter Benjamins Geschichtsphilosophie",
+      "youtube": "Über Walter Benjamins Geschichtsphilosophie (2008)",
+      "score": 0.93,
+      "url": "https://www.youtube.com/watch?v=u31VK4uXc18"
+    },
+    {
       "audio": "Alex Demirovic – Wie normativ ist die Marxsche Kritik der kapitalistischen Gesellschaft",
       "youtube": "Wie normativ ist die Marx'sche Kritik der kapitalistischen Gesellschaft? – Vortrag v Alex Demirović",
       "score": 0.778,
@@ -645,12 +651,6 @@
       "youtube": "Subjektive & objektive Momente physikalischer Erkenntnis – Ein Vortrag von Jörg Huber (2014)",
       "score": 0.805,
       "url": "https://www.youtube.com/watch?v=eP-oRBjfi8U"
-    },
-    {
-      "audio": "Martin Blumentritt – Zum Begriff der Natur und der Wissenschaft bei Marx",
-      "youtube": "Begriff der Natur bei Marx & Adorno – Ein Vortrag von Martin Blumentritt (2015)",
-      "score": 0.789,
-      "url": "https://www.youtube.com/watch?v=pKU3LOmgEUo"
     },
     {
       "audio": "Rolf Pohl – Die maennliche Subjektkonstitution – Sexualität – Gewalt – Abwehr des Weiblichen",
@@ -720,9 +720,9 @@
     },
     {
       "audio": "Podium",
-      "youtube": "Marx & die Kritik des Rechts – Ein Podium mit Christoph Menke & André Kistner (2015)",
+      "youtube": "Left in Darkness: Die Linke, der Islamismus & die Frage der globalen Solidarität | Podium (2024)",
       "score": 0.92,
-      "url": "https://www.youtube.com/watch?v=-VwkdxIbK8g"
+      "url": "https://www.youtube.com/watch?v=4ccOSjhdd40"
     },
     {
       "audio": "Vortrag baumann",
